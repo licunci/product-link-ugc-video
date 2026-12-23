@@ -1,0 +1,5 @@
+name: "product_link_ugc_video"
+title: "商品链接真人带货视频"
+description: "从商品链接或商品图片提取已核实的包装、口味、规格、配料和评价信息，生成20秒竖屏真人带货视频；用户发来抖音等平台商品链接或产品图并要求做带货视频时使用。"
+category: "Shopping"
+include_in_prompt: true
